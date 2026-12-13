@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-12T22:05:15.072049+00:00",
+  "generated_at": "2026-12-13T13:23:12.525313+00:00",
   "domains": {
     "mtalk.google.com": {
       "candidates": [
-        "173.194.64.188",
-        "192.179.25.188",
-        "74.125.69.188"
+        "142.250.101.188",
+        "142.250.141.188",
+        "142.250.26.188"
       ],
       "picked": [
-        "173.194.64.188"
+        "142.250.141.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2BMFaBDLuLO41O0ac00021fqv",
-          "ip": "173.194.64.188",
+          "measurement_id": "2uSuV2qpmIHJgDdXN00021g5j",
+          "ip": "142.250.101.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 202.9,
+          "latency_ms": 233.9,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 198.7,
-            "max": 207.5,
-            "avg": 202.9,
+            "min": 200.1,
+            "max": 254.3,
+            "avg": 233.9,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -37,22 +37,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2WRz5CSMpQkSOqmCi00021fqv",
-          "ip": "74.125.69.188",
+          "measurement_id": "24ZmcaiM06XkbwBmK00021g5j",
+          "ip": "142.250.141.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 206.2,
+          "latency_ms": 226.5,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 196.1,
-            "max": 214.3,
-            "avg": 206.2,
+            "min": 216.2,
+            "max": 238.4,
+            "avg": 226.5,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -61,22 +61,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2ibofYBkfKmmjR0pc00021fqv",
-          "ip": "192.179.25.188",
+          "measurement_id": "2Hh4tlK2qIvsi7KHK00021g5j",
+          "ip": "142.250.26.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 227.4,
+          "latency_ms": 259.3,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 214.1,
-            "max": 242,
-            "avg": 227.4,
+            "min": 246.8,
+            "max": 275.7,
+            "avg": 259.3,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -87,32 +87,31 @@
     },
     "mtalk-dev.google.com": {
       "candidates": [
-        "172.253.155.188",
-        "192.178.212.188",
-        "192.179.17.188"
+        "142.251.116.188",
+        "142.251.2.188"
       ],
       "picked": [
-        "192.179.17.188"
+        "142.251.2.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "20JH5fPQRzTT0rRoX00021fqv",
-          "ip": "192.178.212.188",
+          "measurement_id": "2AfNd90BtzW6xS3y600021g5j",
+          "ip": "142.251.2.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 203.1,
+          "latency_ms": 220.4,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 199.4,
-            "max": 207.5,
-            "avg": 203.1,
+            "min": 205.6,
+            "max": 235.9,
+            "avg": 220.4,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -121,46 +120,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2Nx6tnM3PAdldngLm00021fqv",
-          "ip": "172.253.155.188",
+          "measurement_id": "2jGHB00zNMPj4uDly00021g5j",
+          "ip": "142.251.116.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 223.9,
+          "latency_ms": 245.2,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 213.2,
-            "max": 243.5,
-            "avg": 223.9,
-            "total": 3,
-            "loss": 0,
-            "rcv": 3,
-            "drop": 0
-          }
-        },
-        {
-          "provider": "globalping",
-          "measurement_id": "22YkthG0uwm68UDOs00021fqv",
-          "ip": "192.179.17.188",
-          "port": 5228,
-          "ok": true,
-          "latency_ms": 203.0,
-          "error": "",
-          "location": {
-            "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
-          },
-          "stats": {
-            "min": 198.6,
-            "max": 211.5,
-            "avg": 203,
+            "min": 217.1,
+            "max": 262.4,
+            "avg": 245.2,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -171,31 +146,32 @@
     },
     "mtalk-staging.google.com": {
       "candidates": [
-        "173.194.42.188",
-        "192.178.209.188"
+        "142.250.113.188",
+        "142.250.141.188",
+        "74.125.137.188"
       ],
       "picked": [
-        "192.178.209.188"
+        "142.250.141.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2WNh0SZNkGd7BcvfY00021fqv",
-          "ip": "192.178.209.188",
+          "measurement_id": "2Fb3LMolMZl6GCRnN00021g5j",
+          "ip": "142.250.141.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 206.4,
+          "latency_ms": 221.3,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 201.6,
-            "max": 210.4,
-            "avg": 206.4,
+            "min": 200.8,
+            "max": 237.9,
+            "avg": 221.3,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -204,57 +180,81 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2gLmcY3iElzxEorM700021fqv",
-          "ip": "173.194.42.188",
+          "measurement_id": "2KMb4lTfcmSE5ro8f00021g5j",
+          "ip": "74.125.137.188",
           "port": 5228,
-          "ok": false,
-          "latency_ms": 999999.0,
+          "ok": true,
+          "latency_ms": 229.0,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": null,
-            "max": null,
-            "avg": null,
+            "min": 205.9,
+            "max": 243.8,
+            "avg": 229,
             "total": 3,
-            "loss": 100,
-            "rcv": 0,
-            "drop": 3
+            "loss": 0,
+            "rcv": 3,
+            "drop": 0
+          }
+        },
+        {
+          "provider": "globalping",
+          "measurement_id": "2HPmUgCi2KudBF6ra00021g5j",
+          "ip": "142.250.113.188",
+          "port": 5228,
+          "ok": true,
+          "latency_ms": 271.6,
+          "error": "",
+          "location": {
+            "country": "CN",
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
+          },
+          "stats": {
+            "min": 250.8,
+            "max": 295.9,
+            "avg": 271.6,
+            "total": 3,
+            "loss": 0,
+            "rcv": 3,
+            "drop": 0
           }
         }
       ]
     },
     "alt1-mtalk.google.com": {
       "candidates": [
-        "142.250.100.188",
-        "142.250.96.188"
+        "142.251.96.188",
+        "172.217.216.188"
       ],
       "picked": [
-        "142.250.100.188"
+        "172.217.216.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2FjhmzHS16aPYLDwO00021fqv",
-          "ip": "142.250.96.188",
+          "measurement_id": "2gd78Yq6TA0HvmoP800021g5j",
+          "ip": "172.217.216.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 207.7,
+          "latency_ms": 242.7,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 203.6,
-            "max": 210.6,
-            "avg": 207.7,
+            "min": 233.6,
+            "max": 252.1,
+            "avg": 242.7,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -263,22 +263,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "28cWZS4YheZJGfVPR00021fqv",
-          "ip": "142.250.100.188",
+          "measurement_id": "2pMB1Ngm1q0e6vU2R00021g5j",
+          "ip": "142.251.96.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 203.5,
+          "latency_ms": 269.2,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 201,
-            "max": 208.3,
-            "avg": 203.5,
+            "min": 243.9,
+            "max": 284.8,
+            "avg": 269.2,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -289,31 +289,31 @@
     },
     "alt2-mtalk.google.com": {
       "candidates": [
-        "192.179.21.188",
-        "192.179.25.188"
+        "142.250.100.188",
+        "172.253.145.188"
       ],
       "picked": [
-        "192.179.25.188"
+        "142.250.100.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2kd4LvbdgaL7aV9Dm00021fqv",
-          "ip": "192.179.25.188",
+          "measurement_id": "2JT3boJWQLfiolaCi00021g5j",
+          "ip": "142.250.100.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 207.4,
+          "latency_ms": 268.6,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 206.9,
-            "max": 208.4,
-            "avg": 207.4,
+            "min": 251.3,
+            "max": 283,
+            "avg": 268.6,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -322,22 +322,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2xjwMibf67drkKGAc00021fqv",
-          "ip": "192.179.21.188",
+          "measurement_id": "2nniBoXgYLnd1sJfn00021g5j",
+          "ip": "172.253.145.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 221.1,
+          "latency_ms": 275.1,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 207.7,
-            "max": 234.2,
-            "avg": 221.1,
+            "min": 260,
+            "max": 288.7,
+            "avg": 275.1,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -348,31 +348,31 @@
     },
     "alt3-mtalk.google.com": {
       "candidates": [
-        "172.253.149.188",
-        "64.233.177.188"
+        "172.253.135.188",
+        "192.179.25.188"
       ],
       "picked": [
-        "172.253.149.188"
+        "172.253.135.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2NkelTzG2IGGbH4mK00021fqv",
-          "ip": "64.233.177.188",
+          "measurement_id": "2SUfhN2zCzfFRhewJ00021g5j",
+          "ip": "192.179.25.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 210.9,
+          "latency_ms": 355.8,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 206.5,
-            "max": 214.1,
-            "avg": 210.9,
+            "min": 235.5,
+            "max": 564.8,
+            "avg": 355.8,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -381,22 +381,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2ZCq2FqpnYxNLvlBA00021fqv",
-          "ip": "172.253.149.188",
+          "measurement_id": "2aU4ML7PD03hJRaOk00021g5j",
+          "ip": "172.253.135.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 209.3,
+          "latency_ms": 252.5,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 208.2,
-            "max": 210.8,
-            "avg": 209.3,
+            "min": 231.5,
+            "max": 272.4,
+            "avg": 252.5,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -407,31 +407,31 @@
     },
     "alt4-mtalk.google.com": {
       "candidates": [
-        "142.250.96.188",
-        "173.194.112.188"
+        "172.253.149.188",
+        "173.194.42.188"
       ],
       "picked": [
-        "142.250.96.188"
+        "172.253.149.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2EFMLVEXishpLquhH00021fqv",
-          "ip": "142.250.96.188",
+          "measurement_id": "2G0QnH4aLoEI5QqQV00021g5j",
+          "ip": "172.253.149.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 223.0,
+          "latency_ms": 269.7,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 219.6,
-            "max": 228.8,
-            "avg": 223,
+            "min": 245.9,
+            "max": 290.2,
+            "avg": 269.7,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -440,17 +440,17 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2KLXDqr088M4x7Xd500021fqv",
-          "ip": "173.194.112.188",
+          "measurement_id": "2j3bqLCOdN1mJjy0f00021g5j",
+          "ip": "173.194.42.188",
           "port": 5228,
           "ok": false,
           "latency_ms": 999999.0,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
             "min": null,
@@ -466,31 +466,31 @@
     },
     "alt5-mtalk.google.com": {
       "candidates": [
-        "192.179.21.188",
-        "192.179.23.188"
+        "142.250.96.188",
+        "142.251.96.188"
       ],
       "picked": [
-        "192.179.23.188"
+        "142.251.96.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2y9R355DREZOAsOxs00021fqw",
-          "ip": "192.179.21.188",
+          "measurement_id": "2deCx7TMAgToKH60B00021g5j",
+          "ip": "142.251.96.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 218.6,
+          "latency_ms": 266.2,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 212.2,
-            "max": 230.1,
-            "avg": 218.6,
+            "min": 256.5,
+            "max": 271.6,
+            "avg": 266.2,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -499,22 +499,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2gsdf3Yhp44jbfEjC00021fqw",
-          "ip": "192.179.23.188",
+          "measurement_id": "2mwYHV5TCDrsmKIsy00021g5j",
+          "ip": "142.250.96.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 218.1,
+          "latency_ms": 281.7,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 214.8,
-            "max": 223.3,
-            "avg": 218.1,
+            "min": 280.2,
+            "max": 282.8,
+            "avg": 281.7,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -525,31 +525,31 @@
     },
     "alt6-mtalk.google.com": {
       "candidates": [
-        "172.253.147.188",
-        "64.233.177.188"
+        "142.250.100.188",
+        "192.179.21.188"
       ],
       "picked": [
-        "64.233.177.188"
+        "142.250.100.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2akVdNAnDGLIWoH2t00021fqw",
-          "ip": "172.253.147.188",
+          "measurement_id": "2tb8afsreQLV6x9TF00021g5j",
+          "ip": "192.179.21.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 220.3,
+          "latency_ms": 291.1,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 219.1,
-            "max": 220.9,
-            "avg": 220.3,
+            "min": 264.3,
+            "max": 305.3,
+            "avg": 291.1,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -558,22 +558,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2py69M87BAhJeFkL400021fqw",
-          "ip": "64.233.177.188",
+          "measurement_id": "2MVadMF1vkAfprxvG00021g5j",
+          "ip": "142.250.100.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 207.3,
+          "latency_ms": 261.1,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 199.8,
-            "max": 220.1,
-            "avg": 207.3,
+            "min": 248,
+            "max": 274.8,
+            "avg": 261.1,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -584,31 +584,31 @@
     },
     "alt7-mtalk.google.com": {
       "candidates": [
-        "173.194.112.188",
-        "173.194.45.188"
+        "192.179.25.188",
+        "64.233.177.188"
       ],
       "picked": [
-        "173.194.45.188"
+        "192.179.25.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "272T2qf0sb4K4P8pK00021fqw",
-          "ip": "173.194.45.188",
+          "measurement_id": "2Hr1RCnEeXQH0aTma00021g5j",
+          "ip": "64.233.177.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 221.2,
+          "latency_ms": 280.0,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
-            "min": 215.2,
-            "max": 225.7,
-            "avg": 221.2,
+            "min": 253.4,
+            "max": 304.1,
+            "avg": 280,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -617,7 +617,66 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2yQ4BSUmCSkN3PZiU00021fqw",
+          "measurement_id": "2en5IxMkaDFuTJXna00021g5j",
+          "ip": "192.179.25.188",
+          "port": 5228,
+          "ok": true,
+          "latency_ms": 257.6,
+          "error": "",
+          "location": {
+            "country": "CN",
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
+          },
+          "stats": {
+            "min": 251.8,
+            "max": 267.9,
+            "avg": 257.6,
+            "total": 3,
+            "loss": 0,
+            "rcv": 3,
+            "drop": 0
+          }
+        }
+      ]
+    },
+    "alt8-mtalk.google.com": {
+      "candidates": [
+        "172.253.149.188",
+        "173.194.112.188"
+      ],
+      "picked": [
+        "172.253.149.188"
+      ],
+      "probe_results": [
+        {
+          "provider": "globalping",
+          "measurement_id": "2ObkFzuoZqDSXesGs00021g5j",
+          "ip": "172.253.149.188",
+          "port": 5228,
+          "ok": true,
+          "latency_ms": 278.0,
+          "error": "",
+          "location": {
+            "country": "CN",
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
+          },
+          "stats": {
+            "min": 261.9,
+            "max": 293.8,
+            "avg": 278,
+            "total": 3,
+            "loss": 0,
+            "rcv": 3,
+            "drop": 0
+          }
+        },
+        {
+          "provider": "globalping",
+          "measurement_id": "2tVutmKwwuhOOi6jg00021g5j",
           "ip": "173.194.112.188",
           "port": 5228,
           "ok": false,
@@ -625,9 +684,9 @@
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
+            "city": "Wuhan",
+            "asn": 4837,
+            "network": "CHINA UNICOM China169 Backbone"
           },
           "stats": {
             "min": null,
@@ -637,65 +696,6 @@
             "loss": 100,
             "rcv": 0,
             "drop": 3
-          }
-        }
-      ]
-    },
-    "alt8-mtalk.google.com": {
-      "candidates": [
-        "192.179.23.188",
-        "74.125.197.188"
-      ],
-      "picked": [
-        "74.125.197.188"
-      ],
-      "probe_results": [
-        {
-          "provider": "globalping",
-          "measurement_id": "2HR0s7YrHLVpSQfDC00021fqw",
-          "ip": "74.125.197.188",
-          "port": 5228,
-          "ok": true,
-          "latency_ms": 218.9,
-          "error": "",
-          "location": {
-            "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
-          },
-          "stats": {
-            "min": 214.9,
-            "max": 225.1,
-            "avg": 218.9,
-            "total": 3,
-            "loss": 0,
-            "rcv": 3,
-            "drop": 0
-          }
-        },
-        {
-          "provider": "globalping",
-          "measurement_id": "2RlIajUVC1RugAiVK00021fqw",
-          "ip": "192.179.23.188",
-          "port": 5228,
-          "ok": true,
-          "latency_ms": 221.1,
-          "error": "",
-          "location": {
-            "country": "CN",
-            "city": "Beijing",
-            "asn": 45090,
-            "network": "Shenzhen Tencent Computer Systems Company"
-          },
-          "stats": {
-            "min": 213.5,
-            "max": 232.9,
-            "avg": 221.1,
-            "total": 3,
-            "loss": 0,
-            "rcv": 3,
-            "drop": 0
           }
         }
       ]
