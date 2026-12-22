@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-22T13:56:05.100152+00:00",
+  "generated_at": "2026-12-22T23:01:30.317238+00:00",
   "domains": {
     "mtalk.google.com": {
       "candidates": [
-        "142.250.107.188",
-        "173.194.202.188",
+        "173.194.203.188",
+        "173.194.43.188",
         "192.179.26.188"
       ],
       "picked": [
-        "173.194.202.188"
+        "192.179.26.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2XtVZqRWlUByyRmNq00021jTI",
-          "ip": "142.250.107.188",
+          "measurement_id": "2vle6FUjZP1eXDPBk00021jc5",
+          "ip": "173.194.43.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 362.7,
+          "latency_ms": 183.5,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Shanghai",
-            "asn": 17621,
-            "network": "China Unicom Shanghai network"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 360.4,
-            "max": 365.5,
-            "avg": 362.7,
+            "min": 181.8,
+            "max": 185.9,
+            "avg": 183.5,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -37,46 +37,46 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2XUJpQ4EN5zunU4ZN00021jTI",
+          "measurement_id": "24eBO2TewGVdukoBb00021jc5",
+          "ip": "173.194.203.188",
+          "port": 5228,
+          "ok": true,
+          "latency_ms": 174.8,
+          "error": "",
+          "location": {
+            "country": "CN",
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
+          },
+          "stats": {
+            "min": 168,
+            "max": 186.1,
+            "avg": 174.8,
+            "total": 3,
+            "loss": 0,
+            "rcv": 3,
+            "drop": 0
+          }
+        },
+        {
+          "provider": "globalping",
+          "measurement_id": "2QSWbkT0ArdZFkQIU00021jc5",
           "ip": "192.179.26.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 224.4,
+          "latency_ms": 171.3,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Chengdu",
-            "asn": 37963,
-            "network": "Hangzhou Alibaba Advertising"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 216.5,
-            "max": 232,
-            "avg": 224.4,
-            "total": 3,
-            "loss": 0,
-            "rcv": 3,
-            "drop": 0
-          }
-        },
-        {
-          "provider": "globalping",
-          "measurement_id": "2b0FSyhcEa2i2VEym00021jTI",
-          "ip": "173.194.202.188",
-          "port": 5228,
-          "ok": true,
-          "latency_ms": 216.2,
-          "error": "",
-          "location": {
-            "country": "CN",
-            "city": "Chengdu",
-            "asn": 37963,
-            "network": "Hangzhou Alibaba Advertising"
-          },
-          "stats": {
-            "min": 215.5,
-            "max": 217,
-            "avg": 216.2,
+            "min": 165.4,
+            "max": 179,
+            "avg": 171.3,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -87,32 +87,31 @@
     },
     "mtalk-dev.google.com": {
       "candidates": [
-        "142.251.188.188",
-        "173.194.43.188",
-        "74.125.195.188"
+        "108.177.98.188",
+        "142.250.107.188"
       ],
       "picked": [
-        "74.125.195.188"
+        "142.250.107.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2X7trYdq2CC8O2rwr00021jTI",
-          "ip": "74.125.195.188",
+          "measurement_id": "25L6SMcsmZ4Lj447E00021jc5",
+          "ip": "108.177.98.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 222.6,
+          "latency_ms": 187.1,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Chengdu",
-            "asn": 37963,
-            "network": "Hangzhou Alibaba Advertising"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 215.8,
-            "max": 232.1,
-            "avg": 222.6,
+            "min": 179.9,
+            "max": 196.6,
+            "avg": 187.1,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -121,46 +120,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2Sw6RSrEphO1e6x6Y00021jTI",
-          "ip": "173.194.43.188",
+          "measurement_id": "2grLO24BfCz3DD3cX00021jc5",
+          "ip": "142.250.107.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 261.9,
+          "latency_ms": 171.2,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Chengdu",
-            "asn": 37963,
-            "network": "Hangzhou Alibaba Advertising"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 220,
-            "max": 326.9,
-            "avg": 261.9,
-            "total": 3,
-            "loss": 0,
-            "rcv": 3,
-            "drop": 0
-          }
-        },
-        {
-          "provider": "globalping",
-          "measurement_id": "2XzZLcxsUTkn1pUpo00021jTI",
-          "ip": "142.251.188.188",
-          "port": 5228,
-          "ok": true,
-          "latency_ms": 354.5,
-          "error": "",
-          "location": {
-            "country": "CN",
-            "city": "Shanghai",
-            "asn": 17621,
-            "network": "China Unicom Shanghai network"
-          },
-          "stats": {
-            "min": 345.6,
-            "max": 368.7,
-            "avg": 354.5,
+            "min": 167.3,
+            "max": 175.3,
+            "avg": 171.2,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -171,32 +146,31 @@
     },
     "mtalk-staging.google.com": {
       "candidates": [
-        "142.251.188.188",
-        "173.194.203.188",
-        "192.179.26.188"
+        "192.179.26.188",
+        "74.125.20.188"
       ],
       "picked": [
-        "142.251.188.188"
+        "192.179.26.188"
       ],
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2SLp5K34CQfRzn8Rb00021jTI",
+          "measurement_id": "2vkwm3vKKjSz89ZJ100021jc5",
           "ip": "192.179.26.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 217.2,
+          "latency_ms": 174.5,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Chengdu",
-            "asn": 37963,
-            "network": "Hangzhou Alibaba Advertising"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 213.7,
-            "max": 221.6,
-            "avg": 217.2,
+            "min": 166.2,
+            "max": 181.1,
+            "avg": 174.5,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -205,46 +179,22 @@
         },
         {
           "provider": "globalping",
-          "measurement_id": "2bXG4hJbnbO0kIyqy00021jTI",
-          "ip": "142.251.188.188",
+          "measurement_id": "2QF8Bbae54GREBeq100021jc5",
+          "ip": "74.125.20.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 213.9,
+          "latency_ms": 176.2,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Chengdu",
-            "asn": 37963,
-            "network": "Hangzhou Alibaba Advertising"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 209.6,
-            "max": 220.8,
-            "avg": 213.9,
-            "total": 3,
-            "loss": 0,
-            "rcv": 3,
-            "drop": 0
-          }
-        },
-        {
-          "provider": "globalping",
-          "measurement_id": "2tcgMOxdWy5RyhrG600021jTI",
-          "ip": "173.194.203.188",
-          "port": 5228,
-          "ok": true,
-          "latency_ms": 341.1,
-          "error": "",
-          "location": {
-            "country": "CN",
-            "city": "Shanghai",
-            "asn": 17621,
-            "network": "China Unicom Shanghai network"
-          },
-          "stats": {
-            "min": 336.8,
-            "max": 345.1,
-            "avg": 341.1,
+            "min": 168.7,
+            "max": 180.1,
+            "avg": 176.2,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -263,22 +213,22 @@
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2rfECxKZSmKukljSQ00021jTI",
+          "measurement_id": "2wns1PiwJVXaTEmVK00021jc5",
           "ip": "142.250.101.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 216.3,
+          "latency_ms": 164.0,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Chengdu",
-            "asn": 37963,
-            "network": "Hangzhou Alibaba Advertising"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 213.5,
-            "max": 220.2,
-            "avg": 216.3,
+            "min": 161.9,
+            "max": 165.5,
+            "avg": 164,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -297,22 +247,22 @@
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2r5dZANqB519vEHJj00021jTI",
+          "measurement_id": "2pJj1RVqe23ZAHbhw00021jc5",
           "ip": "192.179.30.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 333.7,
+          "latency_ms": 167.8,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Shanghai",
-            "asn": 17621,
-            "network": "China Unicom Shanghai network"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 325.8,
-            "max": 346.5,
-            "avg": 333.7,
+            "min": 165.1,
+            "max": 172.3,
+            "avg": 167.8,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -331,22 +281,22 @@
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "22Wco3cvjNubloEP300021jTI",
+          "measurement_id": "2teFcDGz3QduqhtZP00021jc5",
           "ip": "172.217.216.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 374.0,
+          "latency_ms": 187.7,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Shanghai",
-            "asn": 17621,
-            "network": "China Unicom Shanghai network"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 362.8,
-            "max": 394.1,
-            "avg": 374,
+            "min": 186.4,
+            "max": 189.3,
+            "avg": 187.7,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -365,22 +315,22 @@
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2zVWEu2UnSBxbWeKk00021jTI",
+          "measurement_id": "2mYC7g9eM7mxAMU0400021jc5",
           "ip": "172.253.145.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 242.7,
+          "latency_ms": 220.7,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Chengdu",
-            "asn": 37963,
-            "network": "Hangzhou Alibaba Advertising"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 241.7,
-            "max": 243.8,
-            "avg": 242.7,
+            "min": 216.6,
+            "max": 225.4,
+            "avg": 220.7,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -399,22 +349,22 @@
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2zHJ7QzXl7OWSoQOY00021jTI",
+          "measurement_id": "2go0leWeLDKxrW6Sr00021jc5",
           "ip": "172.253.135.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 456.8,
+          "latency_ms": 210.8,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Shanghai",
-            "asn": 17621,
-            "network": "China Unicom Shanghai network"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 340.8,
-            "max": 676.7,
-            "avg": 456.8,
+            "min": 206.3,
+            "max": 217.5,
+            "avg": 210.8,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -433,22 +383,22 @@
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "27OA29enKS0LvLugw00021jTI",
+          "measurement_id": "25pP6IBiPEniIDJra00021jc5",
           "ip": "108.177.93.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 372.4,
+          "latency_ms": 207.4,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Shanghai",
-            "asn": 17621,
-            "network": "China Unicom Shanghai network"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 363.4,
-            "max": 381.9,
-            "avg": 372.4,
+            "min": 202,
+            "max": 211.7,
+            "avg": 207.4,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -467,22 +417,22 @@
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2tMb7MeFF8OlTUPFm00021jTI",
+          "measurement_id": "2LutoVDd9gTSbY93100021jc5",
           "ip": "142.251.96.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 369.8,
+          "latency_ms": 200.4,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Shanghai",
-            "asn": 17621,
-            "network": "China Unicom Shanghai network"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 364.7,
-            "max": 374.3,
-            "avg": 369.8,
+            "min": 190.1,
+            "max": 210.4,
+            "avg": 200.4,
             "total": 3,
             "loss": 0,
             "rcv": 3,
@@ -501,22 +451,22 @@
       "probe_results": [
         {
           "provider": "globalping",
-          "measurement_id": "2IWpEkdmFhn586DC700021jTI",
+          "measurement_id": "2YbnMwroszXy8J2mp00021jc5",
           "ip": "192.178.233.188",
           "port": 5228,
           "ok": true,
-          "latency_ms": 402.9,
+          "latency_ms": 207.4,
           "error": "",
           "location": {
             "country": "CN",
-            "city": "Shanghai",
-            "asn": 17621,
-            "network": "China Unicom Shanghai network"
+            "city": "Beijing",
+            "asn": 45090,
+            "network": "Shenzhen Tencent Computer Systems Company"
           },
           "stats": {
-            "min": 386.8,
-            "max": 418.9,
-            "avg": 402.9,
+            "min": 202.8,
+            "max": 210.9,
+            "avg": 207.4,
             "total": 3,
             "loss": 0,
             "rcv": 3,
